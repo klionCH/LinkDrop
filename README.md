@@ -1,61 +1,18 @@
-# 🔗 LinkDrop – Links einfach teilen
+# LinkDrop
 
-**LinkDrop** ist eine minimalistische Web-App, mit der du Sammlungen von Links erstellen und teilen kannst – ganz ohne Account, ganz ohne Cloud. Alles wird im Browser gespeichert.
+LinkDrop ist eine kleine Web-App zum Sammeln und Teilen von Links. Es braucht keinen Account und keinen Server: Alle Daten bleiben im Browser.
 
-Ein klassisches Beispiel: Du möchtest eine Wunschliste aus Produkten verschiedener Online-Shops zusammenstellen und mit Familie oder Freunden teilen. Statt einzelne Links zu verschicken, erstellst du mit LinkDrop eine gemeinsame Liste – einfach, übersichtlich und direkt teilbar.
+## Funktionen
 
----
+- Links zu beliebigen Webseiten hinzufügen
+- Vorschau mit Titel, Bild und Beschreibung (sofern die Seite das unterstützt)
+- Speicherung im localStorage des Browsers
+- Listen als JSON-Datei exportieren und wieder importieren
 
-## ✨ Funktionen
+## Stack
 
-* ➕ Links zu beliebigen Webseiten hinzufügen
-* 🖼 Automatische Vorschau bei unterstützten Seiten (Titel, Bild, Beschreibung)
-* 💾 Speicherung erfolgt im Browser (localStorage)
-* 📤 Wunschliste teilen via JSON-Datei
-* 📥 Wunschliste importieren über Datei
-
----
-
-## 🧪 Beispielanwendung: Wunschliste
-
-1. Öffne LinkDrop
-2. Füge Produkte aus verschiedenen Shops hinzu
-3. Gib Notizen oder Größenwünsche an
-4. Teile die fertige Wunschliste mit einem Klick als Link
-
----
-
-## 🚀 Starte lokal
-
-```bash
-git clone https://github.com/klionCH/LinkDrop.git
-cd linkdrop
-npm install
-npm run dev
-```
-
-Die App ist nun unter `http://localhost:3000` erreichbar.
-
----
-
-## 🧠 Technologie
-
-* Next.js
-* React
-* Tailwind CSS
-* localStorage / JSON Export
-  
-* Shadcn
-* dnd kit
-
----
-
-## 📄 Lizenz
-
-MIT – kostenlos nutzbar und anpassbar.
-
----
-
-## 🤝 Mitmachen
-
-Fehler gefunden? Feature-Idee? Mach gerne ein Issue oder Pull Request auf – ich freuen mich!
+- Next.js
+- React
+- Tailwind CSS
+- shadcn/ui
+- dnd kit
